@@ -1,0 +1,18 @@
+{
+  "name": "FinanzasPro Pro",
+  "short_name": "FinanzasPro",
+  "description": "Sistema de Gestión Financiera y Préstamos",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#060c1a",
+  "theme_color": "#1a0e5e",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2331/2331970.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
